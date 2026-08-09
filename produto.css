@@ -1,0 +1,238 @@
+/*======================================
+        PÁGINA DO PRODUTO
+======================================*/
+
+.pagina-produto{
+
+    max-width:1200px;
+
+    margin:40px auto;
+
+    padding:20px;
+
+    display:grid;
+
+    grid-template-columns:1fr 1fr;
+
+    gap:40px;
+
+    align-items:flex-start;
+
+}
+
+.imagens-produto{
+
+    display:flex;
+
+    flex-direction:column;
+
+}
+
+#produtoImagem{
+
+    width:100%;
+
+    background:#111;
+
+    border-radius:18px;
+
+    object-fit:cover;
+
+    padding:15px;
+
+    box-shadow:0 10px 30px rgba(0,0,0,.5);
+
+}
+
+#produtoMiniaturas{
+
+    display:flex;
+
+    gap:12px;
+
+    margin-top:20px;
+
+    flex-wrap:wrap;
+
+}
+
+#produtoMiniaturas img{
+
+    width:85px;
+
+    height:85px;
+
+    object-fit:cover;
+
+    border-radius:12px;
+
+    cursor:pointer;
+
+    transition:.3s;
+
+    border:2px solid #222;
+
+}
+
+#produtoMiniaturas img:hover{
+
+    border-color:#00c853;
+
+    transform:scale(1.08);
+
+}
+
+/*======================================
+        INFORMAÇÕES DO PRODUTO
+======================================*/
+
+.produto-info{
+
+    display:flex;
+
+    flex-direction:column;
+
+    gap:18px;
+
+    background:#111;
+
+    padding:30px;
+
+    border-radius:18px;
+
+    box-shadow:0 10px 30px rgba(0,0,0,.5);
+
+}
+
+#produtoNome{
+
+    font-size:34px;
+
+    color:#fff;
+
+    line-height:1.3;
+
+}
+
+#produtoPreco{
+
+    font-size:32px;
+
+    color:#00c853;
+
+    font-weight:bold;
+
+}
+
+#produtoDescricao{
+
+    color:#d8d8d8;
+
+    font-size:17px;
+
+    line-height:1.8;
+
+}
+
+#botaoAdicionarProduto{
+
+    width:100%;
+
+    height:55px;
+
+    border:none;
+
+    border-radius:12px;
+
+    background:#00c853;
+
+    color:#fff;
+
+    font-size:18px;
+
+    font-weight:bold;
+
+    cursor:pointer;
+
+    transition:.3s;
+
+}
+
+#botaoAdicionarProduto:hover{
+
+    background:#00a844;
+
+    transform:translateY(-2px);
+
+}
+
+#botaoAdicionarProduto:active{
+
+    transform:scale(.98);
+
+}
+
+/*======================================
+        RESPONSIVIDADE
+======================================*/
+
+@media(max-width:900px){
+
+    .pagina-produto{
+
+        grid-template-columns:1fr;
+
+        gap:30px;
+
+    }
+
+}
+
+@media(max-width:600px){
+
+    .pagina-produto{
+
+        padding:15px;
+
+    }
+
+    .produto-info{
+
+        padding:20px;
+
+    }
+
+    #produtoNome{
+
+        font-size:28px;
+
+    }
+
+    #produtoPreco{
+
+        font-size:26px;
+
+    }
+
+    #produtoDescricao{
+
+        font-size:16px;
+
+    }
+
+    #produtoMiniaturas{
+
+        justify-content:center;
+
+    }
+
+    #produtoMiniaturas img{
+
+        width:70px;
+
+        height:70px;
+
+    }
+
+}
+

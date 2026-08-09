@@ -1,0 +1,110 @@
+<!DOCTYPE html>
+<html lang="pt-BR">
+
+<head>
+<meta charset="UTF-8">
+<meta name="viewport" content="width=device-width, initial-scale=1">
+
+<title>Admin • Men Rich</title>
+
+<link rel="stylesheet" href="admin.css">
+
+</head>
+
+<body class="dark-theme admin">
+
+<h1>Painel Men Rich</h1>
+
+<div class="form-admin">
+
+<input
+id="nome"
+placeholder="Nome do produto"
+>
+
+<input
+id="preco"
+placeholder="Preço"
+>
+
+<select id="categoria">
+
+<option value="bermudas">
+Short
+</option>
+
+<option value="camisa-dryfit">
+Dry Fit
+</option>
+
+<option value="conjunto-fitness">
+Fitness
+</option>
+
+<option value="macaquinho">
+Macaquinho
+</option>
+
+</select>
+
+<input
+id="imagem"
+placeholder="Foto principal"
+>
+
+<textarea
+id="miniaturas"
+placeholder="Miniaturas (1 por linha)"
+></textarea>
+
+<textarea
+id="descricao"
+placeholder="Descrição"
+></textarea>
+
+<button onclick="salvarProduto()">
+
+Adicionar Produto
+
+</button>
+
+</div>
+
+
+<h2 id="contador"></h2>
+
+
+<div class="tabs">
+
+<button onclick="mostrar('todos')">
+Todos
+</button>
+
+<button onclick="mostrar('bermudas')">
+Shorts
+</button>
+
+<button onclick="mostrar('camisa-dryfit')">
+Dry Fit
+</button>
+
+<button onclick="mostrar('conjunto-fitness')">
+Fitness
+</button>
+
+<button onclick="mostrar('macaquinho')">
+Macaquinho
+</button>
+
+</div>
+
+
+<div
+id="listaProdutos"
+class="grid-produtos">
+</div>
+
+<script src="admin.js"></script>
+
+</body>
+</html>

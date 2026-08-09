@@ -1,0 +1,326 @@
+<!DOCTYPE html>
+<html lang="pt-BR">
+
+<head>
+<meta charset="UTF-8">
+<meta name="viewport" content="width=device-width, initial-scale=1.0">
+
+<title>Contato • Men Rich</title>
+
+<link rel="stylesheet" href="main.css">
+</head>
+
+<body class="dark-theme">
+
+<header>
+
+<div class="linha-menu">
+
+<button class="botao-menu" onclick="abrirCategorias()">
+☰
+</button>
+
+<h1>
+<a href="index.html">
+<img
+src="imagens/logo-men-rich.png"
+alt="Men Rich"
+class="logo"
+>
+</a>
+</h1>
+
+<nav
+class="menu-categorias"
+id="menuCategorias"
+>
+
+<button
+class="fechar-menu"
+onclick="fecharCategorias()"
+>
+X
+</button>
+
+<div class="caixa-pesquisa">
+
+<input
+type="text"
+id="pesquisaProduto"
+class="pesquisa-produto"
+placeholder="Buscar produto..."
+oninput="pesquisarProduto()"
+>
+
+<button
+class="limpar-pesquisa"
+onclick="limparPesquisa()"
+>
+X
+</button>
+
+</div>
+
+<div
+id="resultadoPesquisa"
+class="resultado-pesquisa"
+></div>
+
+<a href="index.html">
+🏠 Início
+</a>
+
+<a href="camisetas.html">
+Camisa de Time
+</a>
+
+<a href="bermudas.html">
+Short Dry Fit
+</a>
+
+<a href="camisa-dryfit.html">
+Camisa Dry Fit
+</a>
+
+<a href="conjunto-fitness.html">
+Conjunto Fitness Fem.
+</a>
+
+<a href="macaquinho.html">
+Macaquinho Fitness
+</a>
+
+<a href="contato.html">
+📞 Contato
+</a>
+
+<button class="btn botao-tema-menu">
+Modo claro
+</button>
+
+</nav>
+
+<button
+class="botao-carrinho"
+onclick="abrirCarrinho()"
+>
+
+Carrinho
+<span id="contadorCarrinho">
+0
+</span>
+
+</button>
+
+</div>
+
+</header>
+
+
+<!-- BANNER CONTATO -->
+
+<section class="hero-categoria contato-banner">
+
+<div class="hero-conteudo">
+
+</div>
+
+</section>
+
+
+<section class="pagina-contato">
+
+<div class="caixa-contato">
+
+<h2>
+Fale com a Men Rich
+</h2>
+
+<p>
+Entre em contato para tirar dúvidas,
+consultar produtos e fazer seu pedido.
+</p>
+
+
+<div class="contatos">
+
+
+<a
+class="contato-whatsapp"
+href="https://wa.me/5592984726983"
+target="_blank"
+>
+📱 WhatsApp
+</a>
+
+
+<a
+class="contato-instagram"
+href="https://instagram.com/men.rich_oficial"
+target="_blank"
+>
+📷 Instagram
+</a>
+
+
+<a
+class="contato-email"
+href="https://mail.google.com/mail/?view=cm&fs=1&to=oficialmenrich@gmail.com"
+target="_blank"
+>
+✉️ Gmail
+</a>
+
+
+</div>
+
+
+</div>
+
+</section>
+
+
+<section
+class="carrinho"
+id="carrinho"
+>
+
+<div class="carrinho-caixa">
+
+<button
+class="fechar-carrinho"
+onclick="fecharCarrinho()"
+>
+X
+</button>
+
+<h2>
+Carrinho
+</h2>
+
+<ul id="listaCarrinho"></ul>
+
+<p id="carrinhoVazio">
+Seu carrinho está vazio.
+</p>
+
+<p id="totalCarrinho">
+Total: R$ 0,00
+</p>
+
+<label for="nomeCliente">
+Seu nome:
+</label>
+
+<input
+type="text"
+id="nomeCliente"
+placeholder="Digite seu nome"
+>
+
+<button
+class="botao-finalizar"
+onclick="finalizarPedido()"
+>
+Finalizar pelo WhatsApp
+</button>
+
+</div>
+
+</section>
+
+
+<footer class="rodape">
+
+
+<div class="rodape-container">
+
+
+<div class="rodape-coluna">
+
+<img
+src="imagens/logo-men-rich.png"
+class="logo-rodape"
+alt="Men Rich"
+>
+
+<p>
+Estilo e conforto para o dia a dia e para praticar esportes.
+</p>
+
+</div>
+
+
+
+<div class="rodape-coluna">
+
+<h3>
+Categorias
+</h3>
+
+<a href="bermudas.html">
+Short Dry Fit
+</a>
+
+<a href="camisa-dryfit.html">
+Camisa Dry Fit
+</a>
+
+<a href="conjunto-fitness.html">
+Conjunto Fitness
+</a>
+
+<a href="macaquinho.html">
+Macaquinho Fitness
+</a>
+
+</div>
+
+
+
+<div class="rodape-coluna">
+
+<h3>
+Contato
+</h3>
+
+<a href="contato.html">
+Página de contato
+</a>
+
+<a href="https://instagram.com/men.rich_oficial" target="_blank">
+Instagram
+</a>
+
+<a href="https://wa.me/5592984726983" target="_blank">
+WhatsApp
+</a>
+
+<a href="https://mail.google.com/mail/?view=cm&fs=1&to=oficialmenrich@gmail.com" target="_blank">
+Gmail
+</a>
+
+</div>
+
+
+</div>
+
+
+<p class="copyright">
+© 2026 Men Rich — Todos os direitos reservados
+</p>
+
+
+</footer>
+
+<div
+id="notificacaoCarrinho"
+class="notificacao-carrinho"
+></div>
+
+<script src="produtos.js"></script>
+<script src="app.js"></script>
+
+</body>
+
+</html>

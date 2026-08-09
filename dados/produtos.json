@@ -1,0 +1,164 @@
+{
+    "conjunto-fitness-marrom": {
+        "nome": "Conjunto Fitness (marrom)",
+        "preco": "R$ 54,99",
+        "categoria": "conjunto-fitness",
+        "imagem": "imagens/conjunto fitness marron (1).jpeg",
+        "descricao": "Tamanho G. Conjunto fitness marrom, confortável e estiloso, ideal para academia, treinos e atividades físicas.",
+        "miniaturas": [
+            "imagens/conjunto fitness marron (1).jpeg",
+            "imagens/conjunto fitness marron (2).jpeg"
+        ]
+    },
+    "conjunto-fitness-preto-2": {
+        "nome": "Conjunto Fitness (preto)",
+        "preco": "R$ 54,99",
+        "categoria": "conjunto-fitness",
+        "imagem": "imagens/Conjunto fitness preto.jpeg",
+        "descricao": "Tamanho: P ao M. Conjunto fitness preto, confortável e moderno, ideal para academia, treinos e atividades físicas.",
+        "miniaturas": [
+            "imagens/Conjunto fitness preto.jpeg"
+        ]
+    },
+
+    "conjunto-fitness-vinho": {
+        "nome": "Conjunto Fitness (vinho)",
+        "preco": "R$ 54,99",
+        "categoria": "conjunto-fitness",
+        "imagem": "imagens/Conjunto fitness vinho.jpeg",
+        "descricao": "Tamanho: P ao M. Design elegante combina estilo e praticidade, proporcionando liberdade de movimento e conforto durante os exercícios.",
+        "miniaturas": [
+            "imagens/Conjunto fitness vinho.jpeg"
+        ]
+    },
+    "short-saia-azul-fitness": {
+        "nome": "Short Saia Azul Fitness",
+        "preco": "R$ 49,99",
+        "categoria": "conjunto-fitness",
+        "imagem": "imagens/saia com short azul.jpeg",
+        "descricao": "Tamanho: 36. Short saia azul com visual moderno e feminino, ideal para treinos, academia e atividades esportivas.",
+        "miniaturas": [
+            "imagens/saia com short azul.jpeg"
+        ]
+    },
+
+    "macaquinho-azul": {
+        "nome": "Macaquinho (azul)",
+        "preco": "R$ 54,99",
+        "categoria": "macaquinho",
+        "imagem": "imagens/macquinho azul.jpeg",
+        "descricao": "Tamanho: G ao GG. Macaquinho azul fitness com um visual moderno e elegante, ideal para treinos, academia e atividades esportivas.",
+        "miniaturas": [
+            "imagens/macquinho azul.jpeg"
+        ]
+    },
+
+    "camisa-dry-fit-branca-2": {
+        "nome": "Camisa Dry Fit (branca)",
+        "preco": "R$ 49,99",
+        "categoria": "camisa-dryfit",
+        "imagem": "imagens/Dry Fit Branca (1).jpeg",
+        "descricao": "Tamanho: GG. Camisa branca Dry Fit com um visual clean e versátil, perfeita para combinar estilo e praticidade no dia a dia.",
+        "miniaturas": [
+            "imagens/Dry Fit Branca (1).jpeg"
+        ]
+    },
+
+    "short-dry-fit-cinza": {
+        "nome": "Short Dry Fit (cinza)",
+        "preco": "R$ 39,99",
+        "categoria": "bermudas",
+        "imagem": "imagens/Shrts dry Fit (2).jpeg",
+        "descricao": "Tamanho G. Short cinza em tecido Dry Fit, leve e confortável, ideal para treinos, academia e prática de esportes.",
+        "miniaturas": [
+            "imagens/Shrts dry Fit (2).jpeg",
+            "imagens/Shrts dry Fit (1).jpeg"
+        ]
+    },
+
+    "camisa-dry-fit-vermelha": {
+        "nome": "Camisa Dry Fit (vermelha)",
+        "preco": "R$ 49,99",
+        "categoria": "camisa-dryfit",
+        "imagem": "imagens/camisa Dry fi vermelha (1).jpeg",
+        "descricao": "Tamanho: GG. Camisa vermelha Dry Fit com visual marcante e esportivo, perfeita para quem gosta de se destacar durante os treinos.",
+        "miniaturas": [
+            "imagens/camisa Dry fi vermelha (1).jpeg"
+        ]
+    },
+    
+    "camisa-termica-preta": {
+        "nome": "Camisa Térmica (preta)",
+        "preco": "R$ 39,99",
+        "categoria": "camisa-dryfit",
+        "imagem": "imagens/termica preta (1).jpeg",
+        "descricao": "Tamanho: GG. Camisa térmica confortável e versátil, ideal para treinos, corridas, academia e diversas atividades esportivas.",
+        "miniaturas": [
+            "imagens/termica preta (1).jpeg",
+            "imagens/termica preta (2).jpeg"
+        ]
+    },
+    "camia-termica-azul": {
+        "nome": "Camia Térmica  (azul)",
+        "preco": "R$ 39,99",
+        "categoria": "camisa-dryfit",
+        "imagem": "imagens/termica azul (1).jpeg",
+        "descricao": "Tamanho: GG. Camisa térmica confortável e versátil, ideal para treinos, corridas, academia e diversas atividades esportivas.",
+        "miniaturas": [
+            "imagens/termica azul (1).jpeg",
+            "imagens/termica azul (2).jpeg"
+        ]
+    },
+    "camisa-termica-cinza": {
+        "nome": "Camisa Térmica (cinza)",
+        "preco": "R$ 39,99",
+        "categoria": "camisa-dryfit",
+        "imagem": "imagens/termica cinza (1).jpeg",
+        "descricao": "Tamanho: GG. Camisa térmica confortável e versátil, ideal para treinos, corridas, academia e diversas atividades esportivas.",
+        "miniaturas": [
+            "imagens/termica cinza (1).jpeg",
+            "imagens/termica cinza (2).jpeg"
+        ]
+    },
+
+    "camisa-dry-fit-branca": {
+        "nome": "Camisa Dry fit (branca)",
+        "preco": "R$ 29,99",
+        "categoria": "camisa-dryfit",
+        "imagem": "imagens/Camisa Dry Fit Branca (1).jpeg",
+        "descricao": "Tamanho M. Camisa branca de manga curta em tecido Dry Fit, leve, confortável e respirável.",
+        "miniaturas": [
+            "imagens/Camisa Dry Fit Branca (1).jpeg",
+            "imagens/Camisa Dry Fit Branca (2).jpeg",
+            "imagens/Camisa Dry Fit Branca (3).jpeg"
+        ]
+    },
+
+    "regata-dry-fit": {
+        "nome": "Regata Dry Fit",
+        "preco": "R$ 29,99",
+        "categoria": "camisa-dryfit",
+        "imagem": "imagens/Regata Dry Fit Branca (1).jpeg",
+        "descricao": "Tamanho M. \n\nRegata branca em tecido Dry Fit, leve, confortável e respirável, ideal para academia, treinos e atividades esportivas.",
+        "miniaturas": [
+            "imagens/Regata Dry Fit Branca (1).jpeg",
+            "imagens/Regata Dry Fit Branca (2).jpeg",
+            "imagens/Regata Dry Fit Branca (3).jpeg"
+        ]
+    },
+
+    "regata-dry-fit-preta": {
+        "nome": "Regata Dry Fit (preta)",
+        "preco": "R$ 29,99",
+        "categoria": "camisa-dryfit",
+        "imagem": "imagens/regata-preta (1).jpeg",
+        "descricao": "Tamanho: G. Regata Dry Fit leve, confortável e ideal para atividades físicas.",
+        "miniaturas": [
+            "imagens/regata-preta (1).jpeg",
+            "imagens/regata-preta (2).jpeg",
+            "imagens/regata-preta (3).jpeg"
+        ]
+    }
+
+    
+}
